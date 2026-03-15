@@ -1,0 +1,88 @@
+body {
+  background: #f5f0e8;
+  font-family: monospace;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* title styling */
+.title {
+  display: flex;
+  flex-direction: column;
+}
+.title h1 {
+  font-family: serif;
+  font-size: 2.4em;
+  font-weight: 300;
+  color: #c4541a;
+  margin-bottom: 0;
+}
+.title h2 {
+  font-family: sans-serif;
+  font-size: 1em;
+  font-weight: 300;
+  color: black;
+  margin-top: 0;
+  margin-left: 3em;
+  margin-bottom: 4em;
+}
+
+/* stats */
+.stats {
+  display: flex;
+  flex-direction: column;
+}
+
+.sentence {
+  font-size: 1.5em;
+}
+
+#status {
+  color: #c4541a;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* stat card */
+.stat-card {
+  background: #fdfaf5;
+  padding: 1.5rem;
+  border-radius: 2px;
+  /* flex: 1; */
+  text-align: left;
+}
+
+.stat-card h4 {
+  font-size: em;
+  margin: 0;
+  padding: 0;
+}
+
+.stat-card h3 {
+  font-size: 3em;
+  margin-top: 0.2em;
+  margin-bottom: 0.2em;
+  padding: 0;
+}
+
+.subtext {
+font-size: 0.75em;
+  color: gray;
+  margin: 0;
+  padding: 0;
+}
+
+/* update msg */
+.update {
+  margin-top: 6em;
+  color: gray;
+}

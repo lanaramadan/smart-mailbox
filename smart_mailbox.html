@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Mailbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="title">
+            <h1>📬 <em>Smart Mailbox</em></h1>
+            <h2>Track your mailbox history!</h2>
+        </div>
+        <!-- Stats -->
+        <div class="stats" id="statusCard">
+            <!-- Status -->
+            <p class="sentence">Mailbox is <span id="status">{}</span>.</p>
+            <!-- Current Light -->
+            <div class="details">
+                <div class="stat-card">
+                    <h4>Current Light</h4>
+                    <h3 id="lightValue">{}</h3>
+                    <p class="subtext">ADC reading (0–1023)</p>
+                </div>
+                <!-- Last Opened -->
+                <div class="stat-card">
+                    <h4>Last Opened</h4>
+                    <h3 id="lastOpened">{}</h3>
+                    <p class="subtext">Wednesday, March 11, 2026</p>
+                </div>
+                <!-- Deliveries Today -->
+                <div class="stat-card">
+                    <h4>Deliveries Today</h4>
+                    <h3 id="deliveriesToday">{}</h3>
+                    <p class="subtext">Wednesday, March 11, 2026</p>
+                </div>
+            </div>
+        </div>
+        <p class="update">Last updated at: <span id="lastUpdated">{}</span></p>
+    </div>
+    <script src="./script.js">
+    </script>
+</body>
+</html>
