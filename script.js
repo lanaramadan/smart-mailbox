@@ -1,4 +1,4 @@
-const AUTH_TOKEN = "Jh8gkT5LvSNF3SXiCHAVxbBPXpcQNX0n";
+const AUTH_TOKEN = "AUTH_TOKEN";
 
 let autoRefreshInterval = null;
 let lastStatus = null;
@@ -12,23 +12,22 @@ window.onload = () => {
 // fetch from Blynk HTTP API
 async function fetchMailbox() {
   try {
-    // V0 (light)
-    // V10 (mail status)
     const [lightAdc, mailStatus] = await Promise.all([
-      fetch(`https://blynk.cloud/external/api/get?token=${AUTH_TOKEN}&v0`),
-      fetch(`https://blynk.cloud/external/api/get?token=${AUTH_TOKEN}&v10`),
+      fetch(`https://blynk.cloud/external/api/get?token=${AUTH_TOKEN}&v0`), // V0 (light)
+      fetch(`https://blynk.cloud/external/api/get?token=${AUTH_TOKEN}&v10`), // V10 (mail status)
     ]);
 
     const light = parseFloat(await lightAdc.text());
     const status = (await mailStatus.text()).trim();
 
-    // log the open event
+    // if the mailbox was just opened, log the open event
     if (status === "open" && lastStatus !== "open") {
       recordOpenEvent();
     }
 
     lastStatus = status;
 
+    // update dashboard
     update(light, status);
   } catch (err) {
     console.log(err);
